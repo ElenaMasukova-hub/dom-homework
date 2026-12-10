@@ -2,7 +2,7 @@
   "sourceType": "unambiguous",
   "presets": [
     ["@babel/preset-env", {
-      "modules": false
+      "modules": "commonjs"
     }]
   ]
 }
